@@ -1,20 +1,20 @@
 {
-  "name": "aliyun_python_sdk_cs",
-  "package": "aliyun-python-sdk-cs",
-  "version": "1.0.0",
-  "title": "مكتبة aliyun_python_sdk_cs — مكتبة aliyunsdkcs للغة APL للغة APL",
-  "description": "مكتبة aliyunsdkcs للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkcs.",
-  "entry": "aliyun_python_sdk_cs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aliyun-python-sdk-cs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aliyun_python_sdk_cs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aliyun_python_sdk_cs"
+ "name": "aliyun_python_sdk_cs",
+ "package": "aliyun-python-sdk-cs",
+ "version": "1.0.0",
+ "title": "مكتبة aliyun_python_sdk_cs للغة APL",
+ "description": "مكتبة aliyunsdkcs للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkcs.",
+ "entry": "aliyun_python_sdk_cs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aliyun-python-sdk-cs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aliyun_python_sdk_cs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aliyun_python_sdk_cs"
 }
